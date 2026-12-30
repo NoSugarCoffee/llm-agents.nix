@@ -1,0 +1,35 @@
+README.md
+  s_f9861e731b4687::t_a6a32654af1acc 282-291
+lib/default.nix
+  s_df328a7a88473f::t_a7c14dcd0d016a 17-21
+packages/grok-build-desktop/hashes.json
+  s_df328a7a88473f::t_cb29be5c20af86 1-17
+packages/grok-build-desktop/package.nix
+  s_df328a7a88473f::t_85cb72e74934f5 1-119
+packages/grok-build-desktop/update.py
+  s_df328a7a88473f::t_ae96335672eb86 1-65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "d8819332d3025ed581091af0e8c31a716245c55f",
+  "prompts": {},
+  "sessions": {
+    "s_df328a7a88473f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c2a5-cdbb-7a92-bae6-6223684a66c1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    },
+    "s_f9861e731b4687": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0f4833b2-81b6-4c25-9d40-8cbffa2984e7",
+        "model": "default"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    }
+  }
+}
