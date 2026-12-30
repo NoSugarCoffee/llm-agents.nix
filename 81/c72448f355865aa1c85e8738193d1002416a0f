@@ -1,0 +1,25 @@
+README.md
+  s_df328a7a88473f::t_abcdea66e191db 274,281,285
+packages/grok-build-desktop/package.nix
+  s_df328a7a88473f::t_7d68f2a90f273a 35
+packages/grok/README.md
+  s_df328a7a88473f::t_402bd83a3cb93d 1-22
+packages/grok/package.nix
+  s_df328a7a88473f::t_8f3153adcaa3c6 151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "81c72448f355865aa1c85e8738193d1002416a0f",
+  "prompts": {},
+  "sessions": {
+    "s_df328a7a88473f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c2a5-cdbb-7a92-bae6-6223684a66c1",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    }
+  }
+}
